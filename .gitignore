@@ -1,4 +1,13 @@
+#scraped data
 downloaded_images
+#rename and sort into classes
+
 sorted_trees
-sort_tree.xlsx
-tree
+# label mapping of files and classes
+sort_tree.xlsx 
+#venv name
+tree 
+#dataset
+dataset
+unused
+dataset.rar

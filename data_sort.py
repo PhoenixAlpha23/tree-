@@ -5,7 +5,7 @@ import pandas as pd
 # === Paths ===
 base_dir = "downloaded_images"       # your current dataset
 excel_file = "sort_tree.xlsx"      # update with your Excel filename
-output_dir = "sorted_trees"          # new folder for sorted dataset
+output_dir = "sorted_trees"           # new folder for sorted dataset
 
 # === Load Excel ===
 df = pd.read_excel(excel_file)
